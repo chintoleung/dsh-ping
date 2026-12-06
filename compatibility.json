@@ -4,6 +4,24 @@
   "records": [
     {
       "status": "passed",
+      "dshVersion": "0.2.3-alpha.4",
+      "testkitVersion": "0.2.3-alpha.4",
+      "pluginVersion": "0.1.2",
+      "pluginCommit": "db5cc604a1cbb58636a5bfffdb9664a4c17de68c",
+      "installRef": "github:chintoleung/dsh-ping#db5cc604a1cbb58636a5bfffdb9664a4c17de68c",
+      "node": "v22.22.3",
+      "platform": "darwin 27.2.0 arm64",
+      "unitTests": "passed",
+      "canary": "passed",
+      "verifiedAt": "2026-12-06T08:36:17.824Z",
+      "smoke": "passed",
+      "results": "compat/logs/20261206T0834-dsh-0.2.3-alpha.4.results.json",
+      "channelVersion": "0.2.2-rc.5",
+      "channelCheckedAt": "2026-12-06T08:36:17.824Z",
+      "evidence": "compat/logs/20261206T0834-dsh-0.2.3-alpha.4.log"
+    },
+    {
+      "status": "passed",
       "dshVersion": "0.2.2-rc.5",
       "testkitVersion": "0.2.2-rc.5",
       "pluginVersion": "0.1.2",
@@ -397,5 +415,5 @@
     }
   ],
   "channelVersion": "0.2.2-rc.5",
-  "channelCheckedAt": "2026-11-18T13:37:17.834Z"
+  "channelCheckedAt": "2026-12-06T08:36:17.824Z"
 }
