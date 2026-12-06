@@ -352,8 +352,20 @@ async function runCanary(directory) {
         await assert.rejects(
           () => h.userQuestions.ask(question(agent)),
           (error) => {
-            assert.equal(error, mode === 'no-provider' ? observed : sentinel)
-            if (mode === 'no-provider') assert.equal(error.code, 'NO_PROVIDER')
+            if (mode === 'no-provider') {
+              // A UserQuestionError is a HarnessError: DSH rethrows it untouched.
+              assert.equal(error, observed)
+              assert.equal(error.code, 'NO_PROVIDER')
+              return true
+            }
+            // The sentinel must reach the caller intact, whatever DSH does with a
+            // failing answerer: 0.2.2-rc.5 let a plain Error escape as-is, while
+            // 0.2.3 alphas rethrow a non-HarnessError as UserQuestionError
+            // PROVIDER_ERROR and keep the original as `cause`.
+            if (error !== sentinel) {
+              assert.equal(error.code, 'PROVIDER_ERROR')
+              assert.equal(error.cause, sentinel)
+            }
             return true
           },
         )
