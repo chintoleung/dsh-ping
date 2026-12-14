@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "testedCommit": "300eb17f5e588f44c10656fcaa8b5fa29d695d81",
+  "dshVersion": "0.3.0-rc.2",
+  "executedAt": "2026-12-14T09:34:47.966Z",
+  "node": "v22.22.3",
+  "platform": "darwin 27.2.0 arm64",
+  "syntaxChecks": {
+    "status": "passed"
+  },
+  "unitTests": {
+    "status": "passed"
+  },
+  "canary": {
+    "status": "passed"
+  },
+  "installedDshVersion": "0.3.0-rc.2",
+  "testkitVersion": "0.3.0-rc.2",
+  "smoke": {
+    "status": "passed"
+  }
+}
