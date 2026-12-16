@@ -27,23 +27,23 @@ and approval decisions.
 <!-- dsh-compat:start -->
 ## DSH support at a glance
 
-**✅ Verified with DSH `0.3.0-rc.2`**
+**✅ Verified with DSH `0.3.0-rc.3`**
 
-_`next` as checked December 14, 2026 · 09:36 UTC · Plugin `300eb17`_
+_`next` as checked December 16, 2026 · 09:39 UTC · Plugin `4d44a2d`_
 
 | Check | Published result |
 |---|---|
 | Tracked release channel | `next` |
-| Channel resolved at publish | `0.3.0-rc.2` · checked December 14, 2026 · 09:36 UTC |
-| Tested plugin revision | `300eb17` |
+| Channel resolved at publish | `0.3.0-rc.3` · checked December 16, 2026 · 09:39 UTC |
+| Tested plugin revision | `4d44a2d` |
 | Unit tests | passed |
 | Real-DSH compatibility canary | passed |
 | Installation smoke | passed |
-| Verification time | December 14, 2026 · 09:36 UTC |
-| Test environment | Node.js v22.22.3 · darwin 27.2.0 arm64 |
+| Verification time | December 16, 2026 · 09:39 UTC |
+| Test environment | Node.js v22.22.3 · darwin 27.3.0 arm64 |
 
 [Machine-readable compatibility][compatibility] ·
-[Verification log](https://github.com/chintoleung/dsh-ping/blob/master/compat/logs/20261214T0934-dsh-0.3.0-rc.2.log)
+[Verification log](https://github.com/chintoleung/dsh-ping/blob/master/compat/logs/20261216T0936-dsh-0.3.0-rc.3.log)
 
 We track DSH's `next` channel through release monitoring and
 maintainer-run verification. DSH keeps its native question cards,
@@ -553,23 +553,23 @@ dsh-ping 负责提醒你。问题卡片、回答和审批决定，继续交给 D
 <!-- dsh-compat-zh:start -->
 ## DSH 支持速览
 
-**✅ 已随 DSH `0.3.0-rc.2` 验证**
+**✅ 已随 DSH `0.3.0-rc.3` 验证**
 
-_`next` 检查于 2026-12-14 09:36 UTC · 插件 `300eb17`_
+_`next` 检查于 2026-12-16 09:39 UTC · 插件 `4d44a2d`_
 
 | 项目 | 已发布结果 |
 |---|---|
 | 跟踪的发布渠道 | `next` |
-| 发布时渠道解析 | `0.3.0-rc.2` · 检查于 2026-12-14 09:36 UTC |
-| 被测插件修订 | `300eb17` |
+| 发布时渠道解析 | `0.3.0-rc.3` · 检查于 2026-12-16 09:39 UTC |
+| 被测插件修订 | `4d44a2d` |
 | 单元测试 | 通过 |
 | 真实 DSH 兼容性 canary | 通过 |
 | 安装冒烟测试 | 通过 |
-| 验证时间 | 2026-12-14 09:36 UTC |
-| 测试环境 | Node.js v22.22.3 · darwin 27.2.0 arm64 |
+| 验证时间 | 2026-12-16 09:39 UTC |
+| 测试环境 | Node.js v22.22.3 · darwin 27.3.0 arm64 |
 
 [机器可读兼容性数据][compatibility] ·
-[验证日志](https://github.com/chintoleung/dsh-ping/blob/master/compat/logs/20261214T0934-dsh-0.3.0-rc.2.log)
+[验证日志](https://github.com/chintoleung/dsh-ping/blob/master/compat/logs/20261216T0936-dsh-0.3.0-rc.3.log)
 
 我们通过发布监控与维护者执行的验证跟踪 DSH 的 `next` 渠道。
 DSH 保留原生问题卡片、回答与审批处理；dsh-ping 只负责通知。
