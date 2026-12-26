@@ -27,23 +27,23 @@ and approval decisions.
 <!-- dsh-compat:start -->
 ## DSH support at a glance
 
-**✅ Verified with DSH `0.4.0-alpha.1`**
+**✅ Verified with DSH `0.4.0-alpha.2`**
 
-_`next` as checked December 23, 2026 · 15:37 UTC · Plugin `e3e0320`_
+_`next` as checked December 26, 2026 · 08:39 UTC · Plugin `4153a27`_
 
 | Check | Published result |
 |---|---|
 | Tracked release channel | `next` |
-| Channel resolved at publish | `0.3.0-rc.5` · checked December 23, 2026 · 15:37 UTC |
-| Tested plugin revision | `e3e0320` |
+| Channel resolved at publish | `0.3.0-rc.5` · checked December 26, 2026 · 08:39 UTC |
+| Tested plugin revision | `4153a27` |
 | Unit tests | passed |
 | Real-DSH compatibility canary | passed |
 | Installation smoke | passed |
-| Verification time | December 23, 2026 · 15:37 UTC |
+| Verification time | December 26, 2026 · 08:39 UTC |
 | Test environment | Node.js v22.22.3 · darwin 27.3.0 arm64 |
 
 [Machine-readable compatibility][compatibility] ·
-[Verification log](https://github.com/chintoleung/dsh-ping/blob/master/compat/logs/20261223T1535-dsh-0.4.0-alpha.1.log)
+[Verification log](https://github.com/chintoleung/dsh-ping/blob/master/compat/logs/20261226T0836-dsh-0.4.0-alpha.2.log)
 
 We track DSH's `next` channel through release monitoring and
 maintainer-run verification. DSH keeps its native question cards,
@@ -553,23 +553,23 @@ dsh-ping 负责提醒你。问题卡片、回答和审批决定，继续交给 D
 <!-- dsh-compat-zh:start -->
 ## DSH 支持速览
 
-**✅ 已随 DSH `0.4.0-alpha.1` 验证**
+**✅ 已随 DSH `0.4.0-alpha.2` 验证**
 
-_`next` 检查于 2026-12-23 15:37 UTC · 插件 `e3e0320`_
+_`next` 检查于 2026-12-26 08:39 UTC · 插件 `4153a27`_
 
 | 项目 | 已发布结果 |
 |---|---|
 | 跟踪的发布渠道 | `next` |
-| 发布时渠道解析 | `0.3.0-rc.5` · 检查于 2026-12-23 15:37 UTC |
-| 被测插件修订 | `e3e0320` |
+| 发布时渠道解析 | `0.3.0-rc.5` · 检查于 2026-12-26 08:39 UTC |
+| 被测插件修订 | `4153a27` |
 | 单元测试 | 通过 |
 | 真实 DSH 兼容性 canary | 通过 |
 | 安装冒烟测试 | 通过 |
-| 验证时间 | 2026-12-23 15:37 UTC |
+| 验证时间 | 2026-12-26 08:39 UTC |
 | 测试环境 | Node.js v22.22.3 · darwin 27.3.0 arm64 |
 
 [机器可读兼容性数据][compatibility] ·
-[验证日志](https://github.com/chintoleung/dsh-ping/blob/master/compat/logs/20261223T1535-dsh-0.4.0-alpha.1.log)
+[验证日志](https://github.com/chintoleung/dsh-ping/blob/master/compat/logs/20261226T0836-dsh-0.4.0-alpha.2.log)
 
 我们通过发布监控与维护者执行的验证跟踪 DSH 的 `next` 渠道。
 DSH 保留原生问题卡片、回答与审批处理；dsh-ping 只负责通知。
